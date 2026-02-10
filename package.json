@@ -1,7 +1,7 @@
 {
   "name": "bajaj-api-assignment",
   "version": "1.0.0",
-  "description": "API for Chitkara University Assignment",
+  "description": "API for Bajaj Finserv Assignment",
   "main": "dist/server.js",
   "scripts": {
     "start": "node dist/server.js",
